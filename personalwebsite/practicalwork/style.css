@@ -79,7 +79,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 145px;
 }
 
 body {
@@ -190,6 +190,41 @@ nav a:hover,
 nav a.here {
   background: var(--accent-light);
   color: var(--text);
+}
+
+
+/* Date and time strip (added by script.js) */
+.clock-bar {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.clock-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.clock-date {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.clock-time {
+  flex-shrink: 0;
+  padding: 4px 14px;
+  border-radius: 9px;
+  background: var(--accent-light);
+  color: var(--text);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 
@@ -709,6 +744,10 @@ footer p {
     padding-top: 12px;
     padding-bottom: 12px;
   }
+
+  html { scroll-padding-top: 200px; }
+  .clock-date { font-size: 12px; }
+  .clock-time { font-size: 18px; padding: 3px 10px; }
 
   nav { width: 100%; gap: 3px; }
   nav a { padding: 7px 9px; font-size: 12px; }
