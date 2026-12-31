@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Games | Danish</title>
+
+  <!-- CSS UMUM (dikongsi semua halaman) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="space-background">
+    <div class="star-field" id="homeStars"></div>
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+    <div class="background-grid"></div>
+  </div>
+
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+
+    <a href="homepage.html" class="logo">
+      DANISH<span>.</span>
+    </a>
+
+       <nav class="nav-links">
+            <a href="index.html">Intro</a>
+            <a href="homepage.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="games.html" class="active">Games</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      MY DIGITAL SPACE
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <a href="homepage.html" class="back-link">← Back to home</a>
+
+    <!-- HERO SECTION -->
+    <section class="games-hero">
+
+      <div class="games-hero-content">
+
+        <span class="section-tag">LEVEL 05 / GAME UNIVERSE</span>
+
+        <h1>
+          Beyond The <span>Game.</span>
+        </h1>
+
+        <p>
+          A space for the games I enjoy, virtual worlds I explore
+          and my interest in interactive digital experiences.
+        </p>
+
+        <a href="#play" class="button-primary">
+          EXPLORE GAMES <span>↗</span>
+        </a>
+
+      </div>
+
+
+      <div class="games-visual">
+
+        <div class="pixel-frame">
+          <div class="pixel-symbol">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="pixel-orbit orbit-a"></div>
+        <div class="pixel-orbit orbit-b"></div>
+
+        <span class="games-visual-label">PLAYER 01</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="games-intro">
+
+      <span class="section-tag">A DIFFERENT KIND OF WORLD</span>
+
+      <h2>
+        More Than Just <span>Playing.</span>
+      </h2>
+
+      <p>
+        Gaming is one of the ways I explore creativity, discover
+        different worlds and experience interactive storytelling.
+        Every game offers something different, from its design
+        and atmosphere to the challenges it presents.
+      </p>
+
+    </section>
+
+
+    <!-- PLAYABLE GAMES -->
+    <section class="game-library" id="play">
+      <div class="section-heading">
+        <div>
+          <span class="section-tag">PLAY NOW</span>
+          <h2>Playable Games</h2>
+        </div>
+      </div>
+      <div class="game-grid">
+        <article class="game-card" data-hue="255">
+          <a href="games/spacesurvivor/index.html" style="display:block">
+            <div class="game-card-visual" style="background:#0f1633 url(images/spacesurvivor.jpg) center/contain no-repeat"></div>
+            <div class="game-card-content">
+              <span class="game-category">SURVIVAL</span>
+              <h3>Space Survivor</h3>
+              <p>Move, shoot, level up and pick upgrades to survive in space.</p>
+              <span class="game-status">PLAY GAME →</span>
+            </div>
+          </a>
+        </article>
+        <article class="game-card" data-hue="95" data-shots="games/tangkapbuah/images/latar.png">
+          <a href="games/tangkapbuah/index.html" style="display:block">
+            <div class="game-card-visual" style="background:url(games/tangkapbuah/images/latar.png) center/cover">
+              <img src="games/tangkapbuah/images/bakul.png" alt="" style="width:120px">
+            </div>
+            <div class="game-card-content">
+              <span class="game-category">ARCADE</span>
+              <h3>Game 1</h3>
+              <p>Tangkap Buah: catch the fruit and avoid the bombs.</p>
+              <span class="game-status">PLAY GAME →</span>
+            </div>
+          </a>
+        </article>
+        <article class="game-card" data-hue="350">
+          <a href="games/shadowbound/shadowbound.html" style="display:block">
+            <div class="game-card-visual" style="background:#0b0214 url(images/shadowbound.jpg) center/contain no-repeat"></div>
+            <div class="game-card-content">
+              <span class="game-category">DARK FANTASY</span>
+              <h3>Shadowbound</h3>
+              <p>Explore a mysterious world, fight enemies, collect equipment and defeat powerful bosses.</p>
+              <span class="game-status">PLAY GAME →</span>
+            </div>
+          </a>
+        </article>
+        <!-- GAME BARU: salin satu <article class="game-card"> di atas dan letak sebelum kotak ini -->
+        <div class="game-slot"><strong>More games soon</strong><span>A new world will appear here.</span></div>
+      </div>
+    </section>
+
+
+
+
+    <!-- GAME LIBRARY -->
+    <section class="game-library" id="game-library">
+
+      <div class="section-heading">
+
+        <div>
+          <span class="section-tag">MY COLLECTION</span>
+          <h2>Game Library</h2>
+        </div>
+
+        <span class="section-number">01 — 03</span>
+
+      </div>
+
+
+      <div class="game-grid">
+
+        <!-- GAME CARD 1 -->
+        <article class="game-card" data-hue="150" data-fx="embers">
+
+          <div class="game-card-visual">
+
+            <span class="game-type">ADVENTURE</span>
+
+            <div class="game-pixel-icon">
+              <span>✦</span>
+            </div>
+
+          </div>
+
+          <div class="game-card-content">
+
+            <span class="game-category">01 / EXPLORATION</span>
+
+            <h3>Adventure Games</h3>
+
+            <p>
+              Games that let me explore new environments,
+              discover hidden details and experience different worlds.
+            </p>
+
+            <span class="game-status">INTEREST</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- GAME CARD 2 -->
+        <article class="game-card" data-hue="35">
+
+          <div class="game-card-visual game-visual-two">
+
+            <span class="game-type">CREATIVE</span>
+
+            <div class="game-pixel-icon">
+              <span>▣</span>
+            </div>
+
+          </div>
+
+          <div class="game-card-content">
+
+            <span class="game-category">02 / CREATIVITY</span>
+
+            <h3>Sandbox &amp; Simulation</h3>
+
+            <p>
+              Games that offer freedom to experiment, build,
+              customise and create personal experiences.
+            </p>
+
+            <span class="game-status">INTEREST</span>
+
+          </div>
+
+        </article>
+
+
+        <!-- GAME CARD 3 -->
+        <article class="game-card" data-hue="265" data-fx="snow">
+
+          <div class="game-card-visual game-visual-three">
+
+            <span class="game-type">STRATEGY</span>
+
+            <div class="game-pixel-icon">
+              <span>◇</span>
+            </div>
+
+          </div>
+
+          <div class="game-card-content">
+
+            <span class="game-category">03 / CHALLENGE</span>
+
+            <h3>Strategy &amp; RPG</h3>
+
+            <p>
+              Games that combine character progression,
+              decision-making and engaging gameplay systems.
+            </p>
+
+            <span class="game-status">INTEREST</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- GAME DEVELOPMENT -->
+    <section class="game-development">
+
+      <div class="development-content">
+
+        <span class="section-tag">FUTURE PROJECT</span>
+
+        <h2>
+          Someday, I Want To <span>Create.</span>
+        </h2>
+
+        <p>
+          Beyond playing games, I am also interested in understanding
+          how games are made. From visual design and interactive
+          elements to gameplay mechanics, game development is
+          something I hope to explore further through my IT journey.
+        </p>
+
+        <span class="development-status">
+          <span class="status-dot"></span>
+          CURRENTLY EXPLORING
+        </span>
+
+      </div>
+
+
+      <div class="development-visual">
+
+        <div class="dev-window">
+
+          <div class="dev-window-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="dev-window-body">
+
+            <span class="dev-code-line long"></span>
+            <span class="dev-code-line medium"></span>
+            <span class="dev-code-line short"></span>
+            <span class="dev-code-line long"></span>
+            <span class="dev-code-line medium"></span>
+
+            <div class="dev-pixel">
+              <span>+</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ENDING -->
+    <section class="games-ending">
+
+      <span class="section-tag">NEXT DESTINATION</span>
+
+      <h2>Every Journey Has A Story.</h2>
+
+      <p>
+        Have something in mind? Feel free to get in touch.
+      </p>
+
+      <a href="contact.html" class="button-primary">
+        CONTACT ME <span>↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-logo">
+      DANISH<span>.</span>
+    </div>
+
+    <p>
+      A personal space for ideas, creativity and exploration.
+    </p>
+
+    <span class="copyright">
+      © 2026 DANISH. ALL RIGHTS RESERVED.
+    </span>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="js/script.js"></script>
+</body>
+</html>
