@@ -240,7 +240,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function enterWebsite() {
         if (!screen || leaving) return;
         leaving = true;
-        if (reduceMotion) { window.location.href = "homepage.html#enter"; return; }
+        if (reduceMotion) { window.location.href = "./personalwebsite/homepage.html#enter"; return; }
         play();
     }
 
