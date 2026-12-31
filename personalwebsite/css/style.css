@@ -2873,3 +2873,9 @@ html[data-view] .contact-card[href]:hover { border-color: rgb(var(--app)); box-s
 .gallery-photo .gallery-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .gallery-photo .photo-caption { z-index: 1; }
 .gallery-photo:not(.photo-large) .gallery-img { object-position: center 60%; }
+
+/* ===== ABOUT TANPA KOTAK GAMBAR ===== */
+.profile-section:not(:has(.profile-image-area)) {
+    grid-template-columns: minmax(0, 760px);
+    justify-content: center;
+}
