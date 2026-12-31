@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", function () {
         skip.textContent = "SKIP ⏭";
         skip.style.cssText = "position:fixed;top:24px;right:24px;z-index:200;padding:9px 16px;background:transparent;color:#E5E5E3;border:1px solid rgba(229,229,227,.5);border-radius:20px;font:bold 10px Arial,sans-serif;letter-spacing:2px;cursor:pointer;opacity:.45";
         screen.appendChild(skip);
-        const terus = () => { window.location.href = "homepage.html#enter"; };
+        const terus = () => { window.location.href = "personalwebsite/homepage.html#enter"; };
         skip.onmouseenter = () => { skip.style.opacity = "1"; };
         skip.onmouseleave = () => { skip.style.opacity = ".45"; };
         skip.onclick = terus;
@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", function () {
             c.fillRect(0, 0, W, H);
 
             if (t < END) requestAnimationFrame(frame);
-            else window.location.href = "homepage.html#enter";
+            else window.location.href = "personalwebsite/homepage.html#enter";
         }
 
         requestAnimationFrame(frame);
@@ -240,7 +240,7 @@ document.addEventListener("DOMContentLoaded", function () {
     function enterWebsite() {
         if (!screen || leaving) return;
         leaving = true;
-        if (reduceMotion) { window.location.href = "homepage.html#enter"; return; }
+        if (reduceMotion) { window.location.href = "personalwebsite/homepage.html#enter"; return; }
         play();
     }
 
