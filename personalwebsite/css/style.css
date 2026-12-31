@@ -2868,3 +2868,8 @@ html[data-view] .contact-card i.ball-icon { box-shadow: 0 0 32px rgba(var(--app)
 .contact-card[href^="mailto"] i.ball-icon { background: #fff; border: 3px solid #ea4335; }
 .contact-card[href*="t.me"] i.ball-icon { background: #26a7e6; }
 html[data-view] .contact-card[href]:hover { border-color: rgb(var(--app)); box-shadow: 0 16px 40px rgba(0,0,0,.35), 0 0 28px rgba(var(--app),.45); }
+/* ===== GAMBAR GALLERY ===== */
+.gallery-photo { position: relative; overflow: hidden; }
+.gallery-photo .gallery-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.gallery-photo .photo-caption { z-index: 1; }
+.gallery-photo:not(.photo-large) .gallery-img { object-position: center 60%; }
