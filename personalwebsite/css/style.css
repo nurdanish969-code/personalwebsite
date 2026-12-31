@@ -2835,4 +2835,36 @@ html[data-view] .work-card, html[data-view] .portfolio-card, html[data-view] .ga
   .site-clock span { font-size: 9px; }
   .sound-panel { right: 8px; }
   .sound-panel input { width: 60px; }
+  
+}.portfolio-image .work-icon {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #fff;
 }
+.portfolio-image { position: relative; overflow: hidden; }
+.portfolio-image .portfolio-number {
+    z-index: 1;
+    background: #0b1020;
+    color: #fff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+/* ===== ICON DALAM BEBOLA (CONTACT) ===== */
+.contact-card i.ball-icon { position: relative; overflow: hidden; }
+.contact-card i.ball-icon img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.contact-card i.ball-icon::after { content: ""; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background: radial-gradient(circle at 32% 26%, rgba(255,255,255,.55), transparent 32%);
+  box-shadow: inset -9px -11px 18px rgba(0,0,0,.45), inset 3px 4px 8px rgba(255,255,255,.3); }
+
+/* ===== WARNA BEBOLA IKUT APP ===== */
+.contact-card[href*="instagram"] { --app: 225,48,108; }
+.contact-card[href^="mailto"] { --app: 234,67,53; }
+.contact-card[href*="t.me"] { --app: 38,167,230; }
+html[data-view] .contact-card i.ball-icon { box-shadow: 0 0 32px rgba(var(--app),.75); }
+.contact-card[href*="instagram"] i.ball-icon { background: linear-gradient(45deg, #fdc830, #f5006e 50%, #7a00ff); }
+.contact-card[href^="mailto"] i.ball-icon { background: #fff; border: 3px solid #ea4335; }
+.contact-card[href*="t.me"] i.ball-icon { background: #26a7e6; }
+html[data-view] .contact-card[href]:hover { border-color: rgb(var(--app)); box-shadow: 0 16px 40px rgba(0,0,0,.35), 0 0 28px rgba(var(--app),.45); }
